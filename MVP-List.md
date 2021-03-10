@@ -17,7 +17,7 @@ myPage, a facebook clone, is a social media app where users can create their own
 * users can create a post or delete a post on their own profile page
 * users can post on their friends profile page 
 
-4. ## 4. Comments/Replies
+## 4. Comments/Replies
 * users can comment on their own posts or friends posts 
 * users can reply to a comment 
 * users can reply to a parent reply
