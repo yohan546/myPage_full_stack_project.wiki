@@ -19,7 +19,7 @@
 |column_name|data_type|details|
 |--|--|--|
 |id|integer|not null, primary key|
-|friend_id|integer|not null, indexed, unique: true|
+|friend_id|integer|not null, indexed, unique|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
