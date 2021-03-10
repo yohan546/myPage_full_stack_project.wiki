@@ -5,5 +5,5 @@ Welcome to the full_stack_project wiki!
 # myPage Design Documents
 
 myPage Live 
-* [Database Schema](https://github.com/yohan546/full_stack_project/wiki/Database-Schema)
+* [Database Schema](https://github.com/yohan546/myPage_full_stack_project/wiki/Database-Schema)
 * [MVP List](https://github.com/yohan546/full_stack_project/wiki/MVP-List)
