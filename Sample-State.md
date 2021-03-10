@@ -53,7 +53,7 @@
      modal: true/false
    },
    errors: {
-     signup: ["Password Must be a Minimum of 6 Characters"],
+     signUpForm: ["Password Must be a Minimum of 6 Characters"],
      legin: ["Incorrect Login/Password"],
      postForm: ["Post Body Cannot be Blank"],
      commentBody: ["Comment Body Cannot be Blank"]
