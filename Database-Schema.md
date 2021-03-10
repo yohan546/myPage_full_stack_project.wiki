@@ -2,7 +2,7 @@
 
 ## users
 |column_name|data_type|details|
-|----|-------|----------|
+|--|--|--|
 |id|integer|not null, primary key|
 |username|string|not null, indexed, unique|
 |email|string|not null, indexed, unique|
@@ -28,11 +28,12 @@
 
 ## posts 
 |column_name|data_type|details|
-1. |id|integer|not null, primary key|
-1. |author_id|integer|not null, indexed, unique: true|
-1. |body|string|not null|
-1. |created_at|datetime|not null|
-1. |updated_at|datetime|not null|
+|--|--|--|
+|id|integer|not null, primary key|
+|author_id|integer|not null, indexed, unique: true|
+|body|string|not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
 
 * index on author_id 
 * author_id references users
@@ -40,12 +41,13 @@
 
 ## comments
 |column_name|data_type|details|
-1. |id|integer|not null, primary key|
-1. |author_id|integer|not null, indexed|
-1. |post_id|intger|not null,indexed|
-1. |parent_comment_id|indexed| 
-1. |created_at|datetime|not null|
-1. |updated_at|datetime|not null|
+|--|--|--|
+|id|integer|not null, primary key|
+|author_id|integer|not null, indexed|
+|post_id|intger|not null,indexed|
+|parent_comment_id|indexed| 
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
 
 * index on author_id 
 * author_id references users
@@ -56,12 +58,13 @@
 
 ## (Bonus) likes
 |column_name|data_type|details|
-1. |id|integer|not null, primary key|
-1. |liker_id|not null,indexed|
-1. |post_id|intger|not null, indexed|
-1. |comment_id|integer|not null, indexed|
-1. |created_at|datetime|not null|
-1. |updated_at|datetime|not null|
+|--|--|--|
+|id|integer|not null, primary key|
+|liker_id|not null,indexed|
+|post_id|intger|not null, indexed|
+|comment_id|integer|not null, indexed|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
 
 * index on liker_id 
 * liker_id references users
