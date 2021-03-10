@@ -19,12 +19,12 @@
 |column_name|data_type|details|
 |--|--|--|
 |id|integer|not null, primary key|
-|user_id|integer|not null, indexed|
+|friend_id|integer|not null, indexed, unique: true|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-* index on user_id 
-* user_id references users
+* index on friend_id 
+* friend_id references users
 
 ## posts 
 |column_name|data_type|details|
