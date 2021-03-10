@@ -35,11 +35,13 @@
 * index on author_id 
 * author_id references users
 
+
 ## comments
 |column_name|data_type|details|
 1. |id|integer|not null, primary key|
 1. |author_id|integer|not null, indexed|
 1. |post_id|intger|not null,indexed|
+1. |parent_comment_id|indexed| 
 1. |created_at|datetime|not null|
 1. |updated_at|datetime|not null|
 
@@ -47,7 +49,8 @@
 * author_id references users
 * index on post_id 
 * post_id references posts
-
+* index on parent_comment_id
+* parent_comment_id references posts
 
 
 * index on liker_id 
@@ -57,18 +60,6 @@
 * index on comment_id 
 * comment_id references comments
 
-## replies
-|column_name|data_type|details|
-1. |id|integer|not null, primary key|
-1. |author_id|integer|not null, indexed|
-1. |comment_id|ineger|not null, indexed|
-1. |created_at|datetime|not null|
-1. |updated_at|datetime|not null|
-
-* index on author_id 
-* author_id references users
-* index on comment_id 
-* comment_id references comments
 
 ## (Bonus) likes
 |column_name|data_type|details|
