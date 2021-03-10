@@ -52,15 +52,6 @@
 * index on parent_comment_id
 * parent_comment_id references posts
 
-
-* index on liker_id 
-* liker_id references users
-* index on post_id 
-* post_id references posts
-* index on comment_id 
-* comment_id references comments
-
-
 ## (Bonus) likes
 |column_name|data_type|details|
 1. |id|integer|not null, primary key|
@@ -69,3 +60,10 @@
 1. |comment_id|integer|not null, indexed|
 1. |created_at|datetime|not null|
 1. |updated_at|datetime|not null|
+
+* index on liker_id 
+* liker_id references users
+* index on post_id 
+* post_id references posts
+* index on comment_id 
+* comment_id references comments
