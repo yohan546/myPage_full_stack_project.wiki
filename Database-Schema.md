@@ -2,14 +2,14 @@
 
 ## users
 |column_name|data_type|details|
-|----|:-------:|----------:|
-1. |id|integer|not null, primary key|
-1. |username|string|not null, indexed, unique|
-1. |email|string|not null, indexed, unique|
-1. |password_digest|string|not null|
-1. |session_token|string|not null, indexed, unique|
-1. |created_at|datetime|not null|
-1. |updated_at|datetime|not null|
+|----|-------|----------|
+|id|integer|not null, primary key|
+|username|string|not null, indexed, unique|
+|email|string|not null, indexed, unique|
+|password_digest|string|not null|
+|session_token|string|not null, indexed, unique|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
 
 * index on username, unique: true 
 * index on email, unique: true
