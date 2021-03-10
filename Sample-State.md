@@ -37,13 +37,13 @@
        1: {
          id: 1, 
          author_id: 2, 
-         post_id: 2,
+         post_id: 1,
          body: "You must be very rich"
        },
        2: {
          id: 2,
          author_id: 3,
-         post_id: 2,
+         post_id: 1,
          parent_comment_id: 1,
          body: "Yes indeed, I am"
        }
