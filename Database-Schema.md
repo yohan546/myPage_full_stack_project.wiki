@@ -2,7 +2,7 @@
 
 ## users
 |column_name|data_type|details|
-|----|-------|----------|
+|----|:-------:|----------:|
 1. |id|integer|not null, primary key|
 1. |username|string|not null, indexed, unique|
 1. |email|string|not null, indexed, unique|
