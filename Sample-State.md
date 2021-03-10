@@ -1,4 +1,5 @@
-```{
+```
+{
    entities: {
      users: {
        id: 1 {
