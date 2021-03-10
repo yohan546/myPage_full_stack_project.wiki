@@ -17,12 +17,12 @@
 ## friends
 |column_name|data_type|details|
 1. |id|integer|not null, primary key|
-1. |friend_id|integer|not null, indexed| 
+1. |user_id|integer|not null, indexed| 
 1. |created_at|datetime|not null|
 1. |updated_at|datetime|not null|
 
-* index on friend_id 
-* friend_id references users
+* index on user_id 
+* user_id references users
 
 ## posts 
 |column_name|data_type|details|
