@@ -1,5 +1,4 @@
 Welcome to the myPage_full_stack_project wiki!
-Welcome to the full_stack_project wiki!
 * 
 
 # myPage Design Documents
