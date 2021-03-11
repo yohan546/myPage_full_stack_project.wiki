@@ -1,7 +1,7 @@
 # Frontend Routes
 
 * /login 
-* * Sessionform
+ * Sessionform
 
 * /signup 
 * * SessionForm
