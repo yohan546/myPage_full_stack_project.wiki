@@ -1,29 +1,29 @@
 # Frontend Routes
 
 * /login 
-  * Sessionform
+  * sessionform
 * /signup 
-  * SessionForm
+  * sessionForm
 * /newsfeed
-  * PostIndex
-    * PostIndexItem
-  * SearchBarComponent
-  * SideBarComponent
-  * FriendSuggestionsComponent
+  * postIndex
+    * postIndexItem
+  * searchBarComponent
+  * sideBarComponent
+  * friendSuggestionsComponent
 * /users/:usersId
-  * ProfileComponent
-  * PostIndex
-    * PostIndexItem
+  * profileComponent
+  * postIndex
+    * postIndexItem
 * /post/new
-  * PostForm
+  * postForm
 * /post/:postId
-  * PostShow
+  * postShow
 * /post/:postId/edit
-  * PostEdit
+  * postEdit
 * /comment/new
-  * CommentForm
+  * commentForm
 * /comment/:commentId
-  * CommentShow
+  * commentShow
 * /comment/:commentId/edit
-  * CommentEdit
+  * commentEdit
 
