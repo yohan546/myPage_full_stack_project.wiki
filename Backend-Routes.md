@@ -4,6 +4,7 @@
 * `GET /api/users` - returns the user profile page 
 * `GET /api/users/:id` - returns a specified user profile page
 * `POST /api/users` - sign up page 
+* `PATCH /api/users/edit` - edit users info 
 
 ## `session`
 * `POST /api/session` - log in 
