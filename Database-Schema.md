@@ -49,7 +49,7 @@
 |author_id|integer|not null, indexed|
 |post_id|intger|not null,indexed|
 |body|string|not null|
-|parent_comment_id|indexed| 
+|(Bonus)parent_comment_id|indexed| 
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
@@ -57,6 +57,7 @@
 * author_id references users
 * index on post_id 
 * post_id references posts
+* (Bonus)
 * index on parent_comment_id
 * parent_comment_id references posts
 
