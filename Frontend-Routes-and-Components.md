@@ -7,7 +7,6 @@
 * /newsfeed
   * postIndex
     * postIndexItem
-  * searchBarComponent
   * sideBarComponent
   * friendSuggestionsComponent
 * /users/:usersId
