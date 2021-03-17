@@ -57,7 +57,7 @@
 * author_id references users
 * index on post_id 
 * post_id references posts
-* (Bonus)
+(Bonus)
 * index on parent_comment_id
 * parent_comment_id references posts
 
