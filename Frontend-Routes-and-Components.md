@@ -2,27 +2,33 @@
 
 * /login 
   * sessionform
+
 * /signup 
   * sessionForm
+
 * /newsfeed
-  * postIndex
+  * postComponent
+    * createPostForm
+    * editPostForm
     * postIndexItem
+      *commentIndex
+      *commentIndexItem
+      *commentForm
+    * postIndex
+    * postForm 
   * sideBarComponent
-  * friendSuggestionsComponent
+  * (Bonus)friendSuggestionsComponent
+
 * /users/:usersId
   * profileComponent
-  * postIndex
+  * postComponent
+    * createPostForm
+    * editPostForm
     * postIndexItem
-* /post/new
-  * postForm
-* /post/:postId
-  * postShow
-* /post/:postId/edit
-  * postEdit
-* /comment/new
-  * commentForm
-* /comment/:commentId
-  * commentShow
-* /comment/:commentId/edit
-  * commentEdit
+      *commentIndex
+      *commentIndexItem
+      *commentForm
+    * postIndex
+    * postForm 
+
 
