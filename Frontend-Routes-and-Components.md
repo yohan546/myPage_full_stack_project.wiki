@@ -11,6 +11,8 @@
     * createPostForm
     * editPostForm
     * postIndexItem
+      * createComment
+      * editComment
       * commentIndex
       * commentIndexItem
       * commentForm
@@ -25,6 +27,8 @@
     * createPostForm
     * editPostForm
     * postIndexItem
+      * createComment
+      * editComment
       * commentIndex
       * commentIndexItem
       * commentForm
