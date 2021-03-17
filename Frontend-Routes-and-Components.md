@@ -11,9 +11,9 @@
     * createPostForm
     * editPostForm
     * postIndexItem
-      *commentIndex
-      *commentIndexItem
-      *commentForm
+      * commentIndex
+      * commentIndexItem
+      * commentForm
     * postIndex
     * postForm 
   * sideBarComponent
@@ -25,9 +25,9 @@
     * createPostForm
     * editPostForm
     * postIndexItem
-      *commentIndex
-      *commentIndexItem
-      *commentForm
+      * commentIndex
+      * commentIndexItem
+      * commentForm
     * postIndex
     * postForm 
 
