@@ -33,6 +33,7 @@
 |column_name|data_type|details|
 |--|--|--|
 |id|integer|not null, primary key|
+|wall_id|integer|not null, indexed, unique: true|
 |author_id|integer|not null, indexed, unique: true|
 |body|string|not null|
 |created_at|datetime|not null|
@@ -40,6 +41,8 @@
 
 * index on author_id 
 * author_id references users
+* index on wall_id
+* wall_id references users
 
 
 ## comments
